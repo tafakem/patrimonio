@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@media print {
+  /* Hide headers, navigation, fixed overlays, and buttons */
+  header, nav, .print\:hidden, button {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  /* Reset modal overlays for clean printing */
+  .fixed {
+    position: static !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+  }
+
+  .max-h-\[90vh\] {
+    max-height: none !important;
+  }
+
+  .overflow-y-auto {
+    overflow: visible !important;
+  }
+
+  .shadow-2xl, .shadow-xl, .shadow-md, .shadow-xs {
+    box-shadow: none !important;
+  }
+
+  .border {
+    border-color: #cbd5e1 !important;
+  }
+}
